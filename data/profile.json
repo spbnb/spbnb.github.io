@@ -1,0 +1,556 @@
+{
+  "name": "Peibo Sun",
+  "name_zh": "孙培博",
+  "email": "sun_pb@sjtu.edu.cn",
+  "website": "https://spbnb.github.io/",
+  "github": "https://github.com/spbnb",
+  "updated": "2026-11-28",
+  "role": "Ph.D. Student",
+  "school": "School of Biomedical Engineering",
+  "university": "Shanghai Jiao Tong University",
+  "group": "IT3D",
+  "education": [
+    {
+      "school": "Shanghai Jiao Tong University",
+      "school_zh": "上海交通大学",
+      "degree": "Direct-entry Ph.D. in Electronic Information",
+      "degree_zh": "电子信息 直博博士在读",
+      "department": "School of Biomedical Engineering",
+      "department_zh": "生物医学工程学院",
+      "dates": "Sep 2025 - Present",
+      "dates_zh": "2025.09 - 至今",
+      "logo": "images/SJTULogo.png"
+    },
+    {
+      "school": "Jilin University",
+      "school_zh": "吉林大学",
+      "degree": "B.S. in Biomedical Engineering",
+      "degree_zh": "生物医学工程 学士",
+      "department": "",
+      "department_zh": "",
+      "dates": "Sep 2021 - Jun 2025",
+      "dates_zh": "2021.09 - 2025.06",
+      "logo": "images/JLULogo.png",
+      "rank": "1/36",
+      "cet6": 554
+    }
+  ],
+  "research": [
+    {
+      "title": "Surgical sensing",
+      "title_zh": "手术机器人力与触觉感知",
+      "description": "Fiber Bragg grating force and tactile sensing, fault tolerance, and self-supervised learning for minimally invasive surgical robotics.",
+      "description_zh": "面向微创手术机器人的光纤布拉格光栅（FBG）力与触觉感知、传感容错及自监督学习。",
+      "papers": [
+        "hollow-tmech",
+        "cardiac-fbg",
+        "mask-aware",
+        "hollow-fbg",
+        "palpation"
+      ]
+    },
+    {
+      "title": "Image-guided intervention",
+      "title_zh": "影像引导介入与手术导航",
+      "description": "Image-to-patient registration and online non-rigid registration for robotic bronchoscopy and intraoperative navigation.",
+      "description_zh": "面向机器人支气管镜与术中导航的影像到患者配准、在线非刚性配准。",
+      "papers": [
+        "spreg",
+        "nosi",
+        "bronchoscope-accas2025"
+      ]
+    },
+    {
+      "title": "Robot learning",
+      "title_zh": "机器人学习",
+      "description": "Object-centric world action models and execution-time verification for robust, long-horizon robot manipulation.",
+      "description_zh": "面向鲁棒长时序机器人操作的物体中心世界动作模型与执行期验证。",
+      "papers": [
+        "oa-wam",
+        "checkvla"
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "hollow-tmech",
+      "title": "A Hollow Triaxial FBG Force Sensor With Missing-Channel-Tolerant Reconstruction for Robot-Assisted Minimally Invasive Surgery",
+      "authors": [
+        "Shiyuan Dong*",
+        "Peibo Sun*",
+        "Jianrong Cai",
+        "Yixuan Yang",
+        "Hongen Liao",
+        "Shixiong Fu",
+        "Tiantian Xu",
+        "Zhengkun Yi",
+        "Boyu Zhang",
+        "Tianqi Huang",
+        "Fang Chen†"
+      ],
+      "venue": "IEEE/ASME Transactions on Mechatronics",
+      "short_venue": "IEEE/ASME T-Mech",
+      "year": 2026,
+      "kind": "journal",
+      "status": "Published online",
+      "image": "",
+      "url": "https://doi.org/10.1109/TMECH.2026.3749247",
+      "link_label": "DOI",
+      "equal_contribution": true
+    },
+    {
+      "id": "magnetic-navigation",
+      "title": "A Magnetic Navigation System With Human-Scale Reachability and an Orthogonal Four-Electromagnet Array for Multi-Mode Actuation and Theory-Guided Field Modeling",
+      "authors": [
+        "Jiahang Wang",
+        "Yuhang Liu",
+        "Shiyuan Dong",
+        "Peibo Sun",
+        "Jianrong Cai",
+        "Yunlong Zhu",
+        "Fang Chen",
+        "Chenyao Bai†"
+      ],
+      "venue": "IEEE Robotics and Automation Letters",
+      "short_venue": "IEEE RA-L",
+      "year": 2026,
+      "kind": "journal",
+      "status": "Published",
+      "image": "",
+      "url": "https://doi.org/10.1109/LRA.2026.3732910",
+      "link_label": "DOI",
+      "citation_detail": "11(11), 13167–13174"
+    },
+    {
+      "id": "cardiac-fbg",
+      "title": "A High-Precision Triaxial Force Sensor Based on Fiber Bragg Grating for Cardiac Ablation Catheters",
+      "authors": [
+        "Shiyuan Dong*",
+        "Peibo Sun*",
+        "Shucong Yin",
+        "Shucheng Ye",
+        "Bobo Gu",
+        "Hongen Liao",
+        "Tianqi Huang",
+        "Fang Chen†"
+      ],
+      "venue": "IEEE Transactions on Medical Robotics and Bionics",
+      "short_venue": "IEEE T-MRB",
+      "year": 2026,
+      "kind": "journal",
+      "status": "Published online",
+      "image": "",
+      "url": "https://doi.org/10.1109/TMRB.2026.3742047",
+      "link_label": "DOI",
+      "equal_contribution": true
+    },
+    {
+      "id": "palpation",
+      "title": "An FBG tactile sensor array and self-supervised contrastive learning transformer for tumor depth estimation in robotic palpation",
+      "authors": [
+        "Shiyuan Dong*",
+        "Peibo Sun*",
+        "Jianrong Cai",
+        "Aoji Zhu",
+        "Zhenning Zhou",
+        "Tianqi Huang",
+        "Hongen Liao",
+        "Zhengkun Yi",
+        "Lidong Yang",
+        "Fang Chen†"
+      ],
+      "venue": "npj Robotics",
+      "short_venue": "npj Robotics",
+      "year": 2026,
+      "kind": "journal",
+      "status": "Published",
+      "image": "images/npj robotics.png",
+      "image_alt": "FBG tactile sensor and contrastive learning framework for robotic palpation",
+      "url": "https://doi.org/10.1038/s44182-026-00113-z",
+      "link_label": "DOI",
+      "equal_contribution": true,
+      "citation_detail": "4, article 49",
+      "preprint_url": "https://www.researchsquare.com/article/rs-9278913/v1"
+    },
+    {
+      "id": "mask-aware",
+      "title": "Self-Supervised Mask-Aware Transformers for Fault-Tolerant FBG Force Sensing in Minimally Invasive Surgical Robotics",
+      "authors": [
+        "Peibo Sun*",
+        "Shiyuan Dong*",
+        "Shucheng Ye",
+        "Jianrong Cai",
+        "Yushan Liu",
+        "Hongen Liao",
+        "Tianqi Huang",
+        "Fang Chen†"
+      ],
+      "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+      "short_venue": "IROS 2026",
+      "year": 2026,
+      "kind": "conference",
+      "status": "Published",
+      "image": "images/IROS2026.png",
+      "image_alt": "Overview of mask-aware learning for fault-tolerant FBG force sensing",
+      "url": "https://doi.org/10.1109/IROS61738.2026.11776425",
+      "link_label": "DOI",
+      "equal_contribution": true,
+      "citation_detail": "pp. 10088–10095",
+      "preprint_url": "https://arxiv.org/abs/2606.18628"
+    },
+    {
+      "id": "spreg",
+      "title": "SpReg: An Autonomous Image-to-Patient Registration Framework for Robotic Bronchoscopy",
+      "authors": [
+        "Shucheng Ye*",
+        "Peibo Sun*",
+        "Jiajun Ma",
+        "Wenbo She",
+        "Hongen Liao",
+        "Dingpei Han",
+        "Tianqi Huang",
+        "Fang Chen†"
+      ],
+      "venue": "IEEE International Conference on Robotics and Automation",
+      "short_venue": "ICRA 2026",
+      "year": 2026,
+      "kind": "conference",
+      "status": "Published",
+      "image": "images/SpReg_structure_model.jpg",
+      "image_alt": "SpReg image-to-patient registration framework for robotic bronchoscopy",
+      "url": "https://doi.org/10.1109/ICRA57385.2026.11695949",
+      "equal_contribution": true,
+      "link_label": "DOI",
+      "citation_detail": "pp. 11770–11777"
+    },
+    {
+      "id": "hollow-fbg",
+      "title": "A Fault-Tolerant Hollow Triaxial FBG Force Sensor for Robot-Assisted Minimally Invasive Surgery",
+      "authors": [
+        "Peibo Sun*",
+        "Shiyuan Dong*",
+        "Yicheng Shi",
+        "Jianrong Cai",
+        "Yushan Liu",
+        "Lingyu Chen",
+        "Jiahang Wang",
+        "Yixuan Yang",
+        "Hongen Liao",
+        "Fang Chen†"
+      ],
+      "venue": "22nd Asian Conference on Computer-Aided Surgery",
+      "short_venue": "ACCAS 2026",
+      "year": 2026,
+      "kind": "conference",
+      "status": "Published",
+      "image": "",
+      "url": "https://www.researchgate.net/publication/415311292_A_Fault-Tolerant_Hollow_Triaxial_FBG_Force_Sensor_for_Robot-Assisted_Minimally_Invasive_Surgery",
+      "equal_contribution": true,
+      "link_label": "ResearchGate",
+      "citation_detail": "pp. 14–16"
+    },
+    {
+      "id": "nosi",
+      "title": "NOSI: Non-rigid Online Self-supervised Intraoperative Registration for Bronchoscopic Navigation",
+      "authors": [
+        "Yixuan Yang",
+        "Peibo Sun",
+        "Shucheng Ye",
+        "Shiyuan Dong",
+        "Hongen Liao",
+        "Tianqi Huang†",
+        "Fang Chen†"
+      ],
+      "venue": "22nd Asian Conference on Computer-Aided Surgery",
+      "short_venue": "ACCAS 2026",
+      "year": 2026,
+      "kind": "conference",
+      "status": "Published",
+      "image": "",
+      "url": "https://www.researchgate.net/publication/415320129_NOSI_Non-rigid_Online_Self-supervised_Intraoperative_Registration_for_Bronchoscopic_Navigation",
+      "equal_contribution": false,
+      "link_label": "ResearchGate",
+      "citation_detail": "pp. 121–123"
+    },
+    {
+      "id": "retriever",
+      "title": "Flytrap-Inspired Magnetic Hydrogel Soft Retriever for Endoluminal Retrieval",
+      "authors": [
+        "Jianrong Cai",
+        "Peibo Sun",
+        "Shiyuan Dong",
+        "Jiahang Wang",
+        "Fang Chen",
+        "Hongen Liao",
+        "Boyu Zhang†"
+      ],
+      "venue": "22nd Asian Conference on Computer-Aided Surgery",
+      "short_venue": "ACCAS 2026",
+      "year": 2026,
+      "kind": "conference",
+      "status": "Published",
+      "image": "",
+      "url": "",
+      "equal_contribution": false,
+      "citation_detail": "pp. 20–21"
+    },
+    {
+      "id": "bronchoscope-accas2025",
+      "title": "AI-Driven Autonomous Spatial Registration of Pre-clinical Images to Patient for Bronchoscope Robot",
+      "authors": [
+        "Jiajun Ma*",
+        "Shucheng Ye*",
+        "Peibo Sun*",
+        "Wenbo She",
+        "Hongen Liao",
+        "Dingpei Han†",
+        "Tianqi Huang†",
+        "Fang Chen†"
+      ],
+      "venue": "21st Asian Conference on Computer-Aided Surgery",
+      "short_venue": "ACCAS 2025",
+      "year": 2025,
+      "kind": "conference",
+      "status": "Published",
+      "image": "",
+      "url": "https://smartconf.jp/content/accas2025/programoverview",
+      "link_label": "Conference program",
+      "citation_detail": "pp. 3–4",
+      "equal_contribution": true
+    },
+    {
+      "id": "oa-wam",
+      "title": "OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation",
+      "authors": [
+        "Yushan Liu",
+        "Peibo Sun",
+        "Shoujie Li",
+        "Yifan Xie",
+        "Lingfeng Zhang",
+        "Xintao Chao",
+        "Shiyuan Dong",
+        "Fang Chen",
+        "Xiao-Ping Zhang",
+        "Wenbo Ding†"
+      ],
+      "venue": "arXiv:2605.06481",
+      "short_venue": "Preprint",
+      "year": 2026,
+      "kind": "preprint",
+      "status": "Under review",
+      "image": "images/OA-WAM.png",
+      "image_alt": "Object-addressable world action model for robust robot manipulation",
+      "url": "https://arxiv.org/abs/2605.06481v2",
+      "link_label": "arXiv",
+      "equal_contribution": false
+    },
+    {
+      "id": "checkvla",
+      "title": "CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation",
+      "authors": [
+        "Yushan Liu",
+        "Peibo Sun",
+        "Xintao Chao",
+        "Zhenyang Yang",
+        "Yifan Xie",
+        "Lingfeng Zhang",
+        "Shoujie Li",
+        "Chenyu Tang",
+        "Fang Chen",
+        "Xiao-Ping Zhang",
+        "Wenbo Ding"
+      ],
+      "venue": "arXiv:2607.26789",
+      "short_venue": "Preprint",
+      "year": 2026,
+      "kind": "preprint",
+      "status": "Under review",
+      "image": "",
+      "url": "https://arxiv.org/abs/2607.26789",
+      "link_label": "arXiv",
+      "equal_contribution": false
+    }
+  ],
+  "awards": [
+    {
+      "year": "2024-2025",
+      "title": "National Scholarship",
+      "title_zh": "国家奖学金",
+      "detail": "",
+      "detail_zh": ""
+    },
+    {
+      "year": "2022-2023",
+      "title": "National Scholarship",
+      "title_zh": "国家奖学金",
+      "detail": "",
+      "detail_zh": ""
+    },
+    {
+      "year": "2022-2023",
+      "title": "Outstanding Student",
+      "title_zh": "校优秀学生",
+      "detail": "Jilin University",
+      "detail_zh": "吉林大学"
+    },
+    {
+      "year": "2022-2023",
+      "title": "Outstanding Student Leader",
+      "title_zh": "院优秀学生干部",
+      "detail": "Jilin University, faculty level",
+      "detail_zh": "吉林大学"
+    },
+    {
+      "year": "2022-2023",
+      "title": "Jiushi Xuezhang Scholarship",
+      "title_zh": "究是学长奖学金",
+      "detail": "Jilin University",
+      "detail_zh": "吉林大学"
+    },
+    {
+      "year": "2024",
+      "title": "Third Prize, National Finals",
+      "title_zh": "全国总决赛三等奖",
+      "detail": "National Advanced Mapping Technology and Product Information Modeling Innovation Competition",
+      "detail_zh": "全国大学生先进成图技术与产品信息建模创新大赛"
+    },
+    {
+      "year": "2023",
+      "title": "Second Prize, National Finals",
+      "title_zh": "全国总决赛二等奖",
+      "detail": "17th iCAN Innovation and Entrepreneurship Competition",
+      "detail_zh": "第十七届 iCAN 大学生创新创业大赛"
+    },
+    {
+      "year": "2023",
+      "title": "First Prize, Jilin Division",
+      "title_zh": "吉林赛区一等奖",
+      "detail": "National Undergraduate Electronics Design Contest",
+      "detail_zh": "全国大学生电子设计竞赛"
+    },
+    {
+      "year": "2023",
+      "title": "Second Prize, Jilin Division",
+      "title_zh": "吉林赛区二等奖",
+      "detail": "National Undergraduate Mathematical Modeling Contest",
+      "detail_zh": "全国大学生数学建模竞赛"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-11",
+      "text": "Our paper on missing-channel reconstruction for hollow triaxial FBG force sensors is available online in IEEE/ASME Transactions on Mechatronics.",
+      "paper": "hollow-tmech"
+    },
+    {
+      "date": "2026-11",
+      "text": "Our magnetic navigation system paper appears in the November issue of IEEE Robotics and Automation Letters.",
+      "paper": "magnetic-navigation"
+    },
+    {
+      "date": "2026-09",
+      "text": "Our paper on FBG tactile sensing for tumor depth estimation was published in npj Robotics.",
+      "paper": "palpation"
+    },
+    {
+      "date": "2026-07",
+      "text": "CheckVLA, our work on execution-time verification for robot manipulation, is available on arXiv."
+    },
+    {
+      "date": "2026-06",
+      "text": "Our paper on fault-tolerant FBG force sensing was accepted to IROS 2026."
+    },
+    {
+      "date": "2026-05",
+      "text": "Three papers were accepted to ACCAS 2026."
+    },
+    {
+      "date": "2026-02",
+      "text": "SpReg was accepted to ICRA 2026."
+    },
+    {
+      "date": "2025-07",
+      "text": "I joined IT3D at Shanghai Jiao Tong University as a Ph.D. student."
+    }
+  ],
+  "membership": "IEEE Student Member",
+  "projects": [
+    {
+      "title": "Fault-tolerant FBG force sensing",
+      "title_zh": "FBG 力感知与传感容错算法",
+      "role": "Algorithm development; co-first author",
+      "role_zh": "负责算法；共同第一作者",
+      "venue": "IEEE/ASME T-Mech / IEEE T-MRB / IROS 2026",
+      "papers": [
+        "hollow-tmech",
+        "cardiac-fbg",
+        "mask-aware",
+        "hollow-fbg"
+      ],
+      "bullets": [
+        "Co-first author of the IEEE/ASME T-Mech study on force reconstruction with missing FBG channels and the IEEE T-MRB study on triaxial force sensing for cardiac ablation catheters.",
+        "Developed the force-estimation algorithm for IROS 2026. The model achieved 0.0066 N RMSE with all eight channels and 0.0126 N with four missing, compared with 0.0154 N for a bank of 255 models."
+      ],
+      "bullets_zh": [
+        "以共同第一作者研究中空 FBG 传感器的通道缺失重建和心脏消融导管三轴力感知，成果分别发表于 IEEE/ASME T-Mech 和 IEEE T-MRB。",
+        "负责 IROS 2026 论文的力估计算法。8 路通道完整时均方根误差为 0.0066 N，缺失 4 路时为 0.0126 N，同条件下 255 个专用模型组成的对照为 0.0154 N。"
+      ]
+    },
+    {
+      "title": "Robotic bronchoscopy registration",
+      "title_zh": "SpReg 与支气管镜术中配准",
+      "role": "Co-first author of SpReg and the ACCAS 2025 registration paper",
+      "role_zh": "SpReg 和 ACCAS 2025 配准论文共同第一作者",
+      "venue": "ICRA 2026 / ACCAS 2025–2026",
+      "papers": [
+        "spreg",
+        "bronchoscope-accas2025",
+        "nosi"
+      ],
+      "bullets": [
+        "Co-first author of work on autonomous image-to-patient registration for robotic bronchoscopy at ACCAS 2025 and ICRA 2026.",
+        "Coauthored NOSI, an online self-supervised method for non-rigid registration during bronchoscopic navigation (ACCAS 2026)."
+      ],
+      "bullets_zh": [
+        "以共同第一作者参与机器人支气管镜自主影像–患者配准研究，相关论文分别发表于 ACCAS 2025 和 ICRA 2026。",
+        "参与 NOSI 研究，以在线自监督方法进行支气管镜导航中的非刚性术中配准，论文发表于 ACCAS 2026。"
+      ]
+    },
+    {
+      "title": "FBG tactile sensing for robotic palpation",
+      "title_zh": "FBG 触觉感知与机器人触诊",
+      "role": "Co-first author",
+      "role_zh": "共同第一作者",
+      "venue": "npj Robotics, 2026",
+      "papers": [
+        "palpation"
+      ],
+      "bullets": [
+        "Co-first author of a study combining an FBG tactile sensor array with self-supervised contrastive learning to estimate subsurface tumor depth during robotic palpation."
+      ],
+      "bullets_zh": [
+        "以共同第一作者研究基于 FBG 触觉阵列和自监督对比学习的机器人触诊，估计组织表面下的肿瘤深度。"
+      ]
+    },
+    {
+      "title": "OA-WAM and CheckVLA",
+      "title_zh": "OA-WAM 与 CheckVLA 世界模型算法",
+      "role": "Algorithm development",
+      "role_zh": "负责算法部分",
+      "venue": "Preprints · Under review",
+      "papers": [
+        "oa-wam",
+        "checkvla"
+      ],
+      "bullets": [
+        "Developed algorithms for OA-WAM to track instructed objects across frames and predict actions. The updated model reached 99.0% on LIBERO and succeeded in 89 of 100 nominal trials across five real-robot tasks.",
+        "Developed algorithms for CheckVLA to detect deviations during action execution. In RoboCasa365 simulation, success reached 36.1% versus 27.6% for periodic replanning at the same model-call budget."
+      ],
+      "bullets_zh": [
+        "负责 OA-WAM 算法，跨帧跟踪指令目标并预测动作。更新后的模型在 LIBERO 上成功率为 99.0%，在 5 项真机任务的 100 次常规试验中成功 89 次。",
+        "负责 CheckVLA 算法，使用动作条件世界模型检测并纠正执行偏差。在相同调用预算的 RoboCasa365 仿真中，平均成功率为 36.1%，定时重规划为 27.6%。"
+      ]
+    }
+  ],
+  "researchgate": "https://www.researchgate.net/profile/Peibo-Sun"
+}
