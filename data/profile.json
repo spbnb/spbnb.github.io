@@ -4,7 +4,7 @@
   "email": "sun_pb@sjtu.edu.cn",
   "website": "https://spbnb.github.io/",
   "github": "https://github.com/spbnb",
-  "updated": "2026-11-28",
+  "updated": "2026-12-02",
   "role": "Ph.D. Student",
   "school": "School of Biomedical Engineering",
   "university": "Shanghai Jiao Tong University",
@@ -360,11 +360,12 @@
         "Xiao-Ping Zhang",
         "Wenbo Ding"
       ],
-      "venue": "arXiv:2607.26789",
-      "short_venue": "Preprint",
-      "year": 2026,
-      "kind": "preprint",
-      "status": "Under review",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "short_venue": "AAAI-27",
+      "track": "Main Technical Track",
+      "year": 2027,
+      "kind": "conference",
+      "status": "Accepted",
       "image": "",
       "url": "https://arxiv.org/abs/2607.26789",
       "link_label": "arXiv",
@@ -437,6 +438,11 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12",
+      "paper": "checkvla",
+      "text": "CheckVLA was accepted to the AAAI-27 Main Technical Track!"
+    },
     {
       "date": "2026-11",
       "text": "Our paper on missing-channel reconstruction for hollow triaxial FBG force sensors is available online in IEEE/ASME Transactions on Mechatronics.",
@@ -537,7 +543,7 @@
       "title_zh": "OA-WAM 与 CheckVLA 世界模型算法",
       "role": "Algorithm development",
       "role_zh": "负责算法部分",
-      "venue": "Preprints · Under review",
+      "venue": "OA-WAM: arXiv · CheckVLA: AAAI-27",
       "papers": [
         "oa-wam",
         "checkvla"

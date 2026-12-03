@@ -1,6 +1,6 @@
 # Publication sources
 
-The homepage and both academic CVs use `data/profile.json`. The November 28, 2026 edition lists 12 distinct works from 2025 and 2026. Authors appear in publication order. An asterisk marks equal contribution and a dagger marks correspondence.
+The homepage and both academic CVs use `data/profile.json`. The December 2, 2026 edition lists 12 distinct works from 2025 to 2027, including accepted papers. Authors appear in publication order. An asterisk marks equal contribution and a dagger marks correspondence.
 
 ## Journals
 
@@ -11,12 +11,14 @@ The homepage and both academic CVs use `data/profile.json`. The November 28, 202
 
 ## Conference papers
 
+- Peibo Sun confirmed that CheckVLA was accepted to the AAAI-27 Main Technical Track. The venue is marked as accepted pending proceedings details; the available paper is the [arXiv version](https://arxiv.org/abs/2607.26789). CheckVLA reports RoboCasa365 simulation results at a matched model-call budget.
+
 - IROS 2026 lists the mask-aware Transformer paper on pages 10088–10095. ICRA 2026 lists SpReg on pages 11770–11777. [IROS paper](https://doi.org/10.1109/IROS61738.2026.11776425) · [ICRA paper](https://doi.org/10.1109/ICRA57385.2026.11695949)
 - The ACCAS 2026 proceedings include the hollow triaxial sensor on pages 14–16, the hydrogel retriever on pages 20–21, and NOSI on pages 121–123. The conference proceedings supply the author lists and page ranges. [ACCAS 2026](https://blog.nus.edu.sg/accas2026/)
 - The ACCAS 2025 proceedings list the bronchoscope registration paper on pages 3–4. Jiajun Ma, Shucheng Ye, and Peibo Sun share first authorship. [Final program, OS1-2](https://smartconf.jp/content/accas2025/programoverview)
 
 ## Preprints
 
-- The OA-WAM figures in the research project section follow the second arXiv version dated November 15, 2026. CheckVLA reports RoboCasa365 simulation results at a matched model-call budget. [OA-WAM v2](https://arxiv.org/abs/2605.06481v2) · [CheckVLA](https://arxiv.org/abs/2607.26789)
+- The OA-WAM figures in the research project section follow the second arXiv version dated November 15, 2026. [OA-WAM v2](https://arxiv.org/abs/2605.06481v2)
 
 The public author profile also links individual conference and preprint records. [ResearchGate](https://www.researchgate.net/profile/Peibo-Sun)

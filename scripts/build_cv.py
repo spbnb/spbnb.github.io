@@ -1,5 +1,6 @@
 """Build reference-inspired bilingual academic CVs from shared profile data."""
 from pathlib import Path
+from tempfile import gettempdir
 import json
 from docx import Document
 from docx.shared import Inches, Pt, Cm, RGBColor
@@ -10,7 +11,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=json.loads((ROOT/'data/profile.json').read_text(encoding='utf-8'))
-OUT=ROOT/'resources'
+OUT=Path(gettempdir())/'peibo-academic-cv'
 
 def font(run,size=None,bold=None,italic=None,cjk='SimSun'):
     run.font.name='Times New Roman'
@@ -75,6 +76,8 @@ def citation(doc,paper,zh):
         venue = paper['short_venue']
     else:
         venue = f"{paper['venue']}, {paper['year']}"
+    if paper.get('track'):
+        venue += ' · ' + paper['track']
     if paper.get('citation_detail'):
         venue += ', ' + paper['citation_detail']
     status = paper['status']
@@ -137,12 +140,10 @@ def build(language, *, out_dir=OUT, phone=None):
     para(doc,'* 共同第一作者；† 通讯作者。' if zh else '* Equal contribution; † Corresponding author.',after=3,size=9)
     groups=[('journal','期刊论文','Journal Articles'),('conference','会议论文','Conference Papers'),('preprint','预印本','Preprints')]
     for kind,label_zh,label_en in groups:
-        group_heading=heading(doc,label_zh if zh else label_en,sub=True)
-        if kind == 'preprint':
-            group_heading.paragraph_format.page_break_before = True
-            group_heading.paragraph_format.space_before = Pt(0)
-        for paper in DATA['publications']:
-            if paper['kind']==kind: citation(doc,paper,zh)
+        heading(doc,label_zh if zh else label_en,sub=True)
+        papers = (paper for paper in DATA['publications'] if paper['kind'] == kind)
+        for paper in sorted(papers, key=lambda paper: paper['year'], reverse=True):
+            citation(doc,paper,zh)
     heading(doc,'科研项目经历' if zh else 'Research Projects')
     for project in DATA['projects']:
         p=para(doc,after=2,keep=True);p.paragraph_format.space_before=Pt(6);p.paragraph_format.keep_with_next=True

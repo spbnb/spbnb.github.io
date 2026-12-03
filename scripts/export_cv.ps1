@@ -2,13 +2,14 @@
 # Only documents opened by this script are closed.
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path -Parent $PSScriptRoot
+$draftDirectory = Join-Path $env:TEMP 'peibo-academic-cv'
 $wordExport = $null
 try {
     $wordExport = New-Object -ComObject Word.Application
     $wordExport.Visible = $false
     $wordExport.DisplayAlerts = 0
     foreach ($language in @('EN', 'ZH')) {
-        $sourceFile = Join-Path $repoRoot "resources\Peibo_Sun_CV_$language.docx"
+        $sourceFile = Join-Path $draftDirectory "Peibo_Sun_CV_$language.docx"
         $targetFile = Join-Path $repoRoot "resources\Peibo_Sun_CV_$language.pdf"
         $cvDocument = $null
         try {
